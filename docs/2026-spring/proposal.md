@@ -96,7 +96,7 @@ MicroSims: A Framework for AI-Generated, Scalable Educational Simulations with U
 ## Sample Textbooks
 
 - [Building Intelligent Textbooks](https://dmccreary.github.io/mkdocs-for-intelligent-textbooks/)
-- [Claude Code Skills](https://dmccreary.github.io/claude-skills/)
+- [Claude Code Skills](https://dmccreary.github.io/ibook-skills/)
 - [Automating Instructional Design](https://dmccreary.github.io/automating-instructional-design/)
 - [Learning Graphs](https://dmccreary.github.io/learning-graphs/)
 - [MicroSims Book](https://dmccreary.github.io/microsims/)
